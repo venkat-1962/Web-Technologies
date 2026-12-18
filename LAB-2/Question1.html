@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="Question1.css">
+</head>
+<body>
+  <main class="card-frame">
+    <section class="login-card" aria-labelledby="login-heading">
+      <h1 id="login-heading" class="card-title">Login</h1>
+
+      <form class="login-form" action="#" method="POST">
+        <div class="input-group">
+          <label for="username" class="input-label">Username</label>
+          <div class="input-wrapper">
+            <i class="fa fa-user-o input-icon" aria-hidden="true"></i>
+            <input type="text" id="username" name="username" placeholder="Type your username" autocomplete="username" required>
+          </div>
+        </div>
+
+        <div class="input-group">
+          <label for="password" class="input-label">Password</label>
+          <div class="input-wrapper">
+            <i class="fa fa-lock input-icon" aria-hidden="true"></i>
+            <input type="password" id="password" name="password" placeholder="Type your password" autocomplete="current-password" required>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <a href="#" class="forgot-link">Forgot password?</a>
+        </div>
+
+        <button type="submit" class="btn-login">LOGIN</button>
+      </form>
+
+      <div class="social-section">
+        <p class="divider-text">Or Sign Up Using</p>
+        <div class="social-links">
+          <a href="#" class="social-btn facebook" aria-label="Sign up with Facebook">
+            <i class="fa fa-facebook" aria-hidden="true"></i>
+          </a>
+          <a href="#" class="social-btn twitter" aria-label="Sign up with Twitter">
+            <i class="fa fa-twitter" aria-hidden="true"></i>
+          </a>
+          <a href="#" class="social-btn google" aria-label="Sign up with Google">
+            <i class="fa fa-google" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+
+      <footer class="signup-footer">
+        <p class="divider-text">Or Sign Up Using</p>
+        <a href="#" class="signup-link">SIGN UP</a>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
